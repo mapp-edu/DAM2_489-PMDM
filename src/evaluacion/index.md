@@ -22,3 +22,4 @@ Antes del examen se publica un **simulacro** con la misma estructura, los mismos
 | Prueba | Contenidos | Solución |
 |:---|:---|:---|
 | [Simulacro de examen](./1ev/simulacro) | UP01, UP02, UP03 y proyecto *Explora* (fase 1) | [Solución comentada](./1ev/simulacro-solucion) |
+| [Examen](./1ev/examen) | UP01, UP02, UP03 y proyecto *Explora* (fase 1) | — |
