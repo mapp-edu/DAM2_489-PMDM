@@ -15,13 +15,13 @@ aside: true
 
 | Parte | Contenido | Puntos | Tiempo orientativo |
 |---|---|---|---|
-| A · Test (Aules) | 30 preguntas: 10 de la UP01 y 20 de la UP02 | 3 | 40 min |
-| B · Práctica | Ampliación de tu proyecto Explora (5 apartados) | 7 | 110 min |
-| | **Total** | **10** | **150 min** |
+| A · Test (Aules) | 30 preguntas: 10 de la UP01 y 20 de la UP02 | 3 | 30 min |
+| B · Práctica | Ampliación de tu proyecto Explora (5 apartados) | 7 | 115 min |
+| | **Total** | **10** | **145 min** |
 
 ::: info-box Normas de la parte A
 - Cada pregunta tiene **una sola respuesta correcta** y vale **0,1 puntos**.
-- Cada respuesta incorrecta **resta 0,033 puntos**, un tercio del valor de la pregunta. Las preguntas en blanco no restan.
+- Cada respuesta incorrecta **resta 0,025 puntos**, un cuarto del valor de la pregunta. Las preguntas en blanco no restan.
 - La nota mínima de la parte A es 0.
 :::
 
@@ -464,3 +464,6 @@ En `CAMBIOS.md`, explica brevemente:
 2. Por qué la lista que se muestra se **calcula** a partir del estado en lugar de guardarse como un estado más.
 3. Qué se conserva y qué se pierde al girar la pantalla (búsqueda, filtro, orden y casillas de visitado), y por qué.
 
+::: tip-box Solución
+Cuando hayas repasado el examen, consulta la [solución comentada](./examen-solucion).
+:::

@@ -207,6 +207,7 @@ const UNIT_DEFS: UnitDef[] = [
       ['Simulacro de examen', '/1ev/simulacro'],
       ['Solución del simulacro', '/1ev/simulacro-solucion'],
       ['Examen', '/1ev/examen'],
+      ['Solución del examen', '/1ev/examen-solucion'],
     ],
   },
 ]
