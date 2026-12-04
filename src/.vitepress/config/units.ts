@@ -108,6 +108,8 @@ const UNIT_DEFS: UnitDef[] = [
     ],
     actividades: [
       ['Boletín y rúbrica', '/ejercicios/'],
+      ['Solución A1 · Perfil personal', '/ejercicios/solucion-1'],
+      ['Solución A2 · Conversor', '/ejercicios/solucion-2'],
     ],
   },
   {

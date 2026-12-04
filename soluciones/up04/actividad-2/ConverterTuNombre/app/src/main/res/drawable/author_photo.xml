@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foto de ejemplo. Sustitúyela por tu foto tipo carné (author_photo.webp) y borra este archivo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="#FFCFD8DC"
+        android:pathData="M0,0h200v200h-200z" />
+    <path
+        android:fillColor="#FF78909C"
+        android:pathData="M100,46a34,34 0,1 1,0 68a34,34 0,1 1,0 -68z" />
+    <path
+        android:fillColor="#FF78909C"
+        android:pathData="M30,200c0,-44 32,-70 70,-70s70,26 70,70z" />
+</vector>

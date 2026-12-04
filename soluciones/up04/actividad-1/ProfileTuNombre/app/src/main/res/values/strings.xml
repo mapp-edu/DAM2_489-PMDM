@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name" translatable="false">Perfil TuNombre</string>
+    <!-- Cambia estos datos por los tuyos -->
+    <string name="author_name" translatable="false">Tu Nombre Tu Apellido</string>
+    <string name="author_photo_description">Foto de %1$s</string>
+
+    <string name="follow">Seguir</string>
+    <string name="unfollow">Dejar de seguir</string>
+
+    <string name="hobbies_title">Mis gustos</string>
+    <string name="hobby_hiking">Senderismo</string>
+    <string name="hobby_music">Música</string>
+    <string name="hobby_games">Videojuegos</string>
+    <string name="hobby_photography">Fotografía</string>
+    <string name="hobby_cooking">Cocina</string>
+
+    <string name="gallery_title">Mis fotos</string>
+    <string name="gallery_mountains">Montañas</string>
+    <string name="gallery_beach">Playa</string>
+    <string name="like">Me gusta</string>
+    <string name="unlike">Quitar me gusta</string>
+
+    <string name="pending_messages">Mensajes pendientes: %1$d</string>
+    <string name="add_message">Nuevo mensaje</string>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name" translatable="false">Conversor TuNombre</string>
+    <!-- Cambia estos datos por los tuyos -->
+    <string name="author_name" translatable="false">Tu Nombre Tu Apellido</string>
+    <string name="author_photo_description">Foto de %1$s</string>
+
+    <string name="to_decimal">A decimal</string>
+    <string name="to_binary">A binario</string>
+
+    <string name="decimal_number">Número decimal</string>
+    <string name="binary_number">Número binario</string>
+    <string name="hint_decimal">Solo cifras del 0 al 9, sin signo ni decimales</string>
+    <string name="hint_binary">Solo ceros y unos</string>
+    <string name="error_empty">Escribe un número</string>
+    <string name="error_decimal_digits">Un número decimal solo puede tener cifras del 0 al 9</string>
+    <string name="error_binary_digits">Un número binario solo puede tener ceros y unos</string>
+    <string name="error_too_large">El número es demasiado grande</string>
+
+    <string name="result_binary">Resultado en binario</string>
+    <string name="result_decimal">Resultado en decimal</string>
+    <string name="no_result" translatable="false">—</string>
+
+    <string name="convert">Convertir</string>
+    <string name="clear">Borrar</string>
+</resources>

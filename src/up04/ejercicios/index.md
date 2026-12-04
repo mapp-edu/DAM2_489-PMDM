@@ -101,6 +101,15 @@ Se entregan las **cuatro actividades**. Para cada una:
 3. Comprime **la carpeta** del proyecto (no su contenido) en un `.zip`.
 4. Adjunta en el aula virtual el vídeo y el archivo comprimido.
 
+## Soluciones
+
+Cuando hayas entregado, compara tu trabajo con las soluciones de referencia. Cada una incluye el proyecto completo para abrir en Android Studio:
+
+| Actividad | Solución |
+|:---|:---|
+| Actividad 1 — Perfil personal | [Solución A1](./solucion-1) |
+| Actividad 2 — Conversor | [Solución A2](./solucion-2) |
+
 ## Rúbrica de evaluación
 
 | Criterio | 1 · Incompleto | 2 · Correcto | 3 · Justificado | 4 · Coherente y comunicado |

@@ -1,0 +1,4 @@
+<resources>
+    <!-- Color del corazón de «me gusta» -->
+    <color name="like">#FFE53935</color>
+</resources>
